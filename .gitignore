@@ -17,6 +17,8 @@ target/
 *_mta_build_tmp
 *.mtar
 mta_archives/
+/app/s4-glb-desttester-ui/dist/
+/resources/
 
 # Other
 .DS_Store
