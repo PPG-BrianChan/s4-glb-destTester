@@ -2,6 +2,10 @@
     <Page id="page" title="{i18n>title}">
     <content>
         <Input xmlns="sap.m" id="destName" placeholder="Lorem Ipsum" value="{local>/destName}" />
+        <HBox id="pathBox" alignItems="Center">
+            <Text id="pathPrefix" text="/sap/opu/odata" />
+            <Input id="path" width="30rem" placeholder="/IWFND/CATALOGSERVICE;v=2/" value="{local>/path}" />
+        </HBox>
         <Button xmlns="sap.m" text="Test" id="test" press="onPress"/>
     </content>
     </Page>

@@ -13,6 +13,9 @@
     "@sap/xssec": "^4.9.1",
     "express": "^4"
   },
+  "overrides": {
+    "axios": "1.15.2"
+  },
   "engines": {
     "node": ">=20"
   },

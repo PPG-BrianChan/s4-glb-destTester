@@ -17,7 +17,7 @@
     },
     "dataSources": {
       "mainService": {
-        "uri": "/odata/v4/dest-tester/",
+        "uri": "odata/v4/dest-tester/",
         "type": "OData",
         "settings": {
           "annotations": [],

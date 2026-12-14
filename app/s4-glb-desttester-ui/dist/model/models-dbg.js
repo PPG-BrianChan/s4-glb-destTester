@@ -17,7 +17,7 @@ function (JSONModel, Device) {
         },
 
         createLocalModel: function () {
-            var oModel = new JSONModel({"destName":""});
+            var oModel = new JSONModel({"destName":"", "path":"/IWFND/CATALOGSERVICE;v=2/"});
             oModel.setDefaultBindingMode("TwoWay"); // Update model from UI
             return oModel;
         }

@@ -1,2 +1,2 @@
-sap.ui.define(["sap/ui/model/json/JSONModel","sap/ui/Device"],function(e,n){"use strict";return{createDeviceModel:function(){var t=new e(n);t.setDefaultBindingMode("OneWay");return t},createLocalModel:function(){var n=new e({destName:""});n.setDefaultBindingMode("TwoWay");return n}}});
+sap.ui.define(["sap/ui/model/json/JSONModel","sap/ui/Device"],function(e,n){"use strict";return{createDeviceModel:function(){var t=new e(n);t.setDefaultBindingMode("OneWay");return t},createLocalModel:function(){var n=new e({destName:"",path:"/IWFND/CATALOGSERVICE;v=2/"});n.setDefaultBindingMode("TwoWay");return n}}});
 //# sourceMappingURL=models.js.map
